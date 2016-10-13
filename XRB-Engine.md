@@ -1,5 +1,5 @@
 
-**XRB Engine** is a simple OpenGL game engine for Java, based on [LWJGL](https://www.lwjgl.org) library.
+**XRB Engine** is a simple OpenGL game engine for Java, based on [LWJGL 2](http://legacy.lwjgl.org) library.
 
 ## Features (so far)
 
