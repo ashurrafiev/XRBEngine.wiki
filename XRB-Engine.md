@@ -34,19 +34,6 @@ If you don't want to use git, you can manually download a snapshot of the source
 ### 2. Download assets and libs
 
 Download the latest `assets_and_libs.zip` from [Releases](https://github.com/ashurrafiev/XRBEngine/releases) and extract it into `XRBEngine` folder.
-After this step, the project folder should look like this:
-
-```
-/example_assets
-/lib
-/lib_src
-/src
-/src_examples
-.classpath
-.gitattributes
-.gitignore
-.project
-```
 
 ### 3. Import the project into Eclipse
 
