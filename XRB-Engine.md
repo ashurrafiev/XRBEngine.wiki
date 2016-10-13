@@ -25,7 +25,7 @@ You need [Eclipse](https://eclipse.org) and [JDK](http://www.oracle.com/technetw
 
 ### 1. Clone the sources
 
-Clone the repository from git as usual.
+Clone the repository from GitHub as usual.
 I recommend to keep the name of the directory and the project as `XRBEngine`.
 The sources contain a pre-set Eclipse project (`.project` and `.classpath` files). Once you download the assets and libs, as shown in the next step, eveything will be set up automatically.
 
