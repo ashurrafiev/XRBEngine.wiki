@@ -21,7 +21,7 @@
 
 ### 0. Pre-requisites
 
-You need [Eclipse](https://eclipse.org) and [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) (1.7 or later). I am using Eclipse Mars.1.
+You need [Eclipse](https://eclipse.org) and [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) (1.7 or later). I am using Eclipse Mars.1, so you may want to use this or later to avoid any compatibility issues.
 
 ### 1. Clone the sources
 
@@ -37,7 +37,6 @@ Download the latest `assets_and_libs.zip` from [Releases](https://github.com/ash
 After this step, the project folder should look like this:
 
 ```
-/bin
 /example_assets
 /lib
 /lib_src
